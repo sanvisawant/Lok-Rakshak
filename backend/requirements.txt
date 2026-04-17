@@ -1,10 +1,13 @@
 fastapi
-uvicorn
-websockets
+uvicorn[standard]
 opencv-python
 ultralytics
 scikit-learn
 numpy
-pandas
+pyttsx3
+SpeechRecognition
+pyaudio
 twilio
+qrcode[pil]
 python-dotenv
+requests
